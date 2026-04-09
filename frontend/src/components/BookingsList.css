@@ -1,0 +1,86 @@
+.no-bookings {
+  color: #6b7280;
+  font-size: 0.9rem;
+  padding: 24px 0;
+}
+
+.bookings-table-wrapper {
+  overflow-x: auto;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+}
+
+.bookings-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  font-size: 0.875rem;
+}
+
+.bookings-table th {
+  background: #f9fafb;
+  text-align: left;
+  padding: 12px 16px;
+  font-weight: 600;
+  color: #374151;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.bookings-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #f3f4f6;
+  color: #374151;
+  vertical-align: top;
+}
+
+.bookings-table tr:last-child td {
+  border-bottom: none;
+}
+
+.bookings-table tr:hover td {
+  background: #f9fafb;
+}
+
+.booking-id {
+  color: #9ca3af;
+  width: 40px;
+}
+
+.booking-profile-name {
+  display: block;
+  font-weight: 500;
+}
+
+.booking-profile-title {
+  display: block;
+  color: #9ca3af;
+  font-size: 0.8rem;
+}
+
+.booking-slot {
+  white-space: nowrap;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 99px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.status-badge--confirmed {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.status-badge--cancelled {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.status-badge--pending {
+  background: #fef9c3;
+  color: #ca8a04;
+}

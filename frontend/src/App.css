@@ -1,0 +1,46 @@
+.app {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px 16px 64px;
+}
+
+.app-header {
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.app-header h1 {
+  font-size: 2rem;
+  color: #2563eb;
+  margin-bottom: 6px;
+}
+
+.app-header p {
+  color: #6b7280;
+  font-size: 1rem;
+}
+
+.app-status {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 60vh;
+  font-size: 1.1rem;
+  color: #6b7280;
+}
+
+.app-status--error {
+  color: #dc2626;
+}
+
+.section {
+  margin-bottom: 48px;
+}
+
+.section-title {
+  font-size: 1.2rem;
+  color: #374151;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #e5e7eb;
+}
